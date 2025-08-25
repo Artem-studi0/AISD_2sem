@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programm files\\aisd\\lab3\\zad1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AE3741C-76E7-4772-9219-61F2E2FE6CD3}|AISD3LAB\\AISD3LAB.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\AISD3LAB\\AISD3LAB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2AE3741C-76E7-4772-9219-61F2E2FE6CD3}|AISD3LAB\\AISD3LAB.vcxproj|solutionrelative:AISD3LAB\\AISD3LAB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237CAA9F-7FD9-470C-B94C-5E54A25936C3}|dop2\\dop2.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\dop2\\dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{237CAA9F-7FD9-470C-B94C-5E54A25936C3}|dop2\\dop2.vcxproj|solutionrelative:dop2\\dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBC24EC-A0C6-43AF-A819-5BEC460E7D27}|dop1\\dop1.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\dop1\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9BBC24EC-A0C6-43AF-A819-5BEC460E7D27}|dop1\\dop1.vcxproj|solutionrelative:dop1\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD96A495-1F26-4956-9308-4F3FF7AF2E2D}|osnzad\\osnzad.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\osnzad\\osnzad.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BD96A495-1F26-4956-9308-4F3FF7AF2E2D}|osnzad\\osnzad.vcxproj|solutionrelative:osnzad\\osnzad.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5931E57A-5AE9-46A6-93FA-7FA422CCDBEA}|zad22\\zad22.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\zad22\\zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5931E57A-5AE9-46A6-93FA-7FA422CCDBEA}|zad22\\zad22.vcxproj|solutionrelative:zad22\\zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27C2F276-E941-4124-8A92-5076BF68CD27}|zad222\\zad222.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\zad222\\zad222.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{27C2F276-E941-4124-8A92-5076BF68CD27}|zad222\\zad222.vcxproj|solutionrelative:zad222\\zad222.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B776272E-D7A0-4BAC-850A-3E9C89E81C6D}|dop3\\dop3.vcxproj|D:\\Programm files\\aisd\\lab3\\zad1\\dop3\\dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B776272E-D7A0-4BAC-850A-3E9C89E81C6D}|dop3\\dop3.vcxproj|solutionrelative:dop3\\dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AISD3LAB.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\AISD3LAB\\AISD3LAB.cpp",
+              "RelativeDocumentMoniker": "AISD3LAB\\AISD3LAB.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\AISD3LAB\\AISD3LAB.cpp",
+              "RelativeToolTip": "AISD3LAB\\AISD3LAB.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T20:49:40.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dop3.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\dop3\\dop3.cpp",
+              "RelativeDocumentMoniker": "dop3\\dop3.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\dop3\\dop3.cpp",
+              "RelativeToolTip": "dop3\\dop3.cpp",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T20:30:10.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dop2.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\dop2\\dop2.cpp",
+              "RelativeDocumentMoniker": "dop2\\dop2.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\dop2\\dop2.cpp",
+              "RelativeToolTip": "dop2\\dop2.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T20:28:08.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dop1.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\dop1\\dop1.cpp",
+              "RelativeDocumentMoniker": "dop1\\dop1.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\dop1\\dop1.cpp",
+              "RelativeToolTip": "dop1\\dop1.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T20:26:43.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "osnzad.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\osnzad\\osnzad.cpp",
+              "RelativeDocumentMoniker": "osnzad\\osnzad.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\osnzad\\osnzad.cpp",
+              "RelativeToolTip": "osnzad\\osnzad.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAHYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T19:54:02.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "zad222.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\zad222\\zad222.cpp",
+              "RelativeDocumentMoniker": "zad222\\zad222.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\zad222\\zad222.cpp",
+              "RelativeToolTip": "zad222\\zad222.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-30T19:47:23.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "zad2.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab3\\zad1\\zad22\\zad2.cpp",
+              "RelativeDocumentMoniker": "zad22\\zad2.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab3\\zad1\\zad22\\zad2.cpp",
+              "RelativeToolTip": "zad22\\zad2.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-23T19:07:15.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

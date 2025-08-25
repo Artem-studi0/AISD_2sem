@@ -1,0 +1,6 @@
+﻿  osnzad.cpp
+D:\Programm files\aisd\lab3\zad1\osnzad\osnzad.cpp(38,9): warning C4101: buf: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\osnzad\osnzad.cpp(79,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Programm files\aisd\lab3\zad1\osnzad\osnzad.cpp(84,23): warning C4244: =: преобразование "unsigned __int64" в "int", возможна потеря данных
+D:\Programm files\aisd\lab3\zad1\osnzad\osnzad.cpp(89,23): warning C4244: =: преобразование "unsigned __int64" в "int", возможна потеря данных
+  osnzad.vcxproj -> D:\Programm files\aisd\lab3\zad1\x64\Debug\osnzad.exe

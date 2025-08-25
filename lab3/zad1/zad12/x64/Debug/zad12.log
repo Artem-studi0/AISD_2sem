@@ -1,0 +1,9 @@
+﻿  zad12.cpp
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(26,9): warning C4101: time_bubble: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(26,21): warning C4101: time_quick: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(25,10): warning C4101: start_bubble: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(25,47): warning C4101: end_quick: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(25,24): warning C4101: end_bubble: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(24,7): warning C4101: n: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad12\zad12.cpp(25,35): warning C4101: quick_start: неиспользованная локальная переменная
+  zad12.vcxproj -> D:\Programm files\aisd\lab3\zad1\x64\Debug\zad12.exe

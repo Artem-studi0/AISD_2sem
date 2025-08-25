@@ -1,0 +1,5 @@
+﻿  zad2.cpp
+D:\Programm files\aisd\lab3\zad1\zad22\zad2.cpp(79,10): warning C4101: buf: неиспользованная локальная переменная
+D:\Programm files\aisd\lab3\zad1\zad22\zad2.cpp(120,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Programm files\aisd\lab3\zad1\zad22\zad2.cpp(124,23): warning C4244: =: преобразование "unsigned __int64" в "int", возможна потеря данных
+  zad22.vcxproj -> D:\Programm files\aisd\lab3\zad1\x64\Debug\zad22.exe

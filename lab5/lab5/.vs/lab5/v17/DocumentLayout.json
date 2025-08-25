@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programm files\\aisd\\lab5\\lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26002309-0B5C-4744-A0DA-19F448CF4BB7}|lab6\\lab6.vcxproj|D:\\Programm files\\aisd\\lab5\\lab5\\lab6\\lab6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{26002309-0B5C-4744-A0DA-19F448CF4BB7}|lab6\\lab6.vcxproj|solutionrelative:lab6\\lab6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12CB1D33-22A6-45DC-8A75-98DF69D5A13B}|lab5\\lab5.vcxproj|D:\\Programm files\\aisd\\lab5\\lab5\\lab5\\lab5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12CB1D33-22A6-45DC-8A75-98DF69D5A13B}|lab5\\lab5.vcxproj|solutionrelative:lab5\\lab5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DOWLOADS\\Source (4).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DOWLOADS\\Source (5).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Source (5).cpp",
+              "DocumentMoniker": "D:\\DOWLOADS\\Source (5).cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\DOWLOADS\\Source (5).cpp",
+              "ToolTip": "D:\\DOWLOADS\\Source (5).cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\DOWLOADS\\Source (5).cpp",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAUwJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-02T16:15:13.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab6.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab5\\lab5\\lab6\\lab6.cpp",
+              "RelativeDocumentMoniker": "lab6\\lab6.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab5\\lab5\\lab6\\lab6.cpp",
+              "RelativeToolTip": "lab6\\lab6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-02T16:15:03.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Source (4).cpp",
+              "DocumentMoniker": "D:\\DOWLOADS\\Source (4).cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\DOWLOADS\\Source (4).cpp",
+              "ToolTip": "D:\\DOWLOADS\\Source (4).cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\DOWLOADS\\Source (4).cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-02T15:49:28.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab5.cpp",
+              "DocumentMoniker": "D:\\Programm files\\aisd\\lab5\\lab5\\lab5\\lab5.cpp",
+              "RelativeDocumentMoniker": "lab5\\lab5.cpp",
+              "ToolTip": "D:\\Programm files\\aisd\\lab5\\lab5\\lab5\\lab5.cpp",
+              "RelativeToolTip": "lab5\\lab5.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-02T15:49:22.713Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

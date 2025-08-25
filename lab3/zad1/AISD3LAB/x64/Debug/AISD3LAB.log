@@ -1,0 +1,4 @@
+﻿  AISD3LAB.cpp
+D:\Programm files\aisd\lab3\zad1\AISD3LAB\AISD3LAB.cpp(80,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Programm files\aisd\lab3\zad1\AISD3LAB\AISD3LAB.cpp(84,23): warning C4244: =: преобразование "unsigned __int64" в "int", возможна потеря данных
+  AISD3LAB.vcxproj -> D:\Programm files\aisd\lab3\zad1\x64\Debug\AISD3LAB.exe

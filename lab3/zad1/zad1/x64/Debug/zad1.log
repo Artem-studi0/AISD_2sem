@@ -1,0 +1,4 @@
+﻿  sort.cpp
+D:\Programm files\aisd\lab3\zad1\zad1\sort.cpp(73,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Programm files\aisd\lab3\zad1\zad1\sort.cpp(76,23): warning C4244: =: преобразование "unsigned __int64" в "int", возможна потеря данных
+LINK : fatal error LNK1168: не удается открыть D:\Programm files\aisd\lab3\zad1\x64\Debug\zad1.exe для записи
